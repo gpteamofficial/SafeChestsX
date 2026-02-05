@@ -1,0 +1,13 @@
+name: SafeChestsX
+main: com.safechestsx.SafeChestsX
+version: 1.0.0
+api-version: '1.21'
+author: OpenAI
+commands:
+  claimchest:
+    description: Claim and protect chests
+    usage: /claimchest
+    aliases: [scx]
+permissions:
+  safechestsx.use:
+    default: true
